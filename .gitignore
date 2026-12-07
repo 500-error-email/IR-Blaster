@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+
+# Local configuration (SDK path, signing)
+local.properties
+
+# IDE
+*.iml
+.idea/
+
+# Android Studio / native builds
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
